@@ -32,27 +32,26 @@ The Caesar cipher replaces each letter with another letter a fixed number of pos
 
 1. Make sure Python is installed.
 2. Install Flask:
-   
-   pip install -r requirements.txt
-   
+
+<pre>pip install -r requirements.txt</pre>
+
 3. Run the app:
-   
-   python caesar_app.py
-   
+
+<pre>python caesar_app.py</pre>
+
 4. Open your browser and go to:
-   
-   http://127.0.0.1:5001
-   
+
+<pre>http://127.0.0.1:5001</pre>
 
 ## Project Structure
 
-
+<pre>
 caesar-cipher-flask/
 ├── caesar_app.py
 ├── requirements.txt
 ├── README.md
 └── screenshot.png
-
+</pre>
 
 ## Author
 
